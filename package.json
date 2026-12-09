@@ -1,0 +1,9 @@
+{
+  "name": "developer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal developer portfolio: static site, no build step.",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
