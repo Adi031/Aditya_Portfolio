@@ -1,70 +1,60 @@
-# Developer Portfolio
+# Aditya Kumar Rajpoot
 
-A personal portfolio for a Java Full Stack Developer. Cinematic noir look (obsidian, warm white, muted amber), frosted-glass surfaces, a rotating dial motif and live background scenes.
+**Aspiring Software Developer | Java Full-Stack Development**
 
-Plain HTML, CSS and JavaScript. **No build step and no dependencies**, so it deploys to Vercel (or any static host) as-is.
+[Live Portfolio](https://adityakumarrajpoot.vercel.app) · [GitHub](https://github.com/Adi031) · [LinkedIn](https://www.linkedin.com/in/aditya-kumar-rajpoot/)
 
-## Project structure
+## About
 
-```
-index.html          page structure
-css/styles.css      all styling (themes, glass, layout)
-js/content.js       <- YOUR CONTENT: name, about, skills, projects, contact
-js/utils.js         small helpers
-js/logos.js         ~70 official tech logos (picked automatically by skill name)
-js/icons.js         icons, custom icons and the logo-matching logic
-js/app.js           navigation, rendering, scroll reveals
-js/effects.js       rotating dial, glass shine
-js/scenes.js        live background scenes (hero city, projector beam, ...)
-js/explore.js       optional look switcher (add #explore to the URL)
-assets/images/      project screenshots
-favicon.svg  vercel.json  package.json  robots.txt
-```
+This is my personal portfolio website. It presents my profile, technical skills, software projects, and contact information in a clean, interactive interface.
 
-## Update your content
+## Tech Stack
 
-Everything personal lives in **`js/content.js`**:
+- HTML
+- CSS
+- JavaScript
 
-- `profile`: your name, role, intro and About text
-- `skills`: groups of tech tiles. Add or rename a skill and its **logo is picked automatically from the name** (e.g. "Docker", "React", "MongoDB", "Spring Boot", "C++"). Second value `1` = use often, `0` = still learning (dashed). Names with no logo get a neat initials badge.
-- `projects`: title, description, two highlights, tech, GitHub and demo links
-- `contact`: email, LinkedIn, GitHub, resume
+The portfolio is a static website with no build dependencies.
 
-For a project screenshot, put the file in `assets/images/` and add `image: "assets/images/my-project.png"` to that project.
-For a resume button, put `resume.pdf` in `assets/` and set its `href` to `assets/resume.pdf`.
+## Run Locally
 
-### Skills and logos
+Use the local development script configured in `package.json`:
 
-- Logos are matched by name, ignoring case, spaces and dots, so `"Node.js"`, `"node"` and `"NodeJS"` all show the Node logo.
-- Other spellings (e.g. `"AWS"`, `"Postgres"`, `"VS Code"`) are mapped in `LOGO_ALIASES` in `js/icons.js`. Add your own there.
-- To use your own icon for something with no standard logo, add it to `CUSTOM_ICONS` in `js/icons.js` as `"Name": ["#F1EEE8", "#101010", "<svg ...>"]`.
-- Groups are free-form: rename, merge or add groups in `skills` (for example one group called "Backend & Databases").
-
-## Run locally
-
-Any static server works:
-
-```
-npm run dev          # uses npx serve
-# or
-python -m http.server 8000
+```bash
+npm run dev
 ```
 
-Open the printed address. (Opening `index.html` directly also works for most things.)
+This serves the project as a static website. You can also open `index.html` directly in a browser.
 
-## Deploy to Vercel
+## Project Structure
 
-1. Create a GitHub repository and push this folder.
-2. On vercel.com choose **Add New, Project** and import the repository.
-3. Framework Preset: **Other**. Leave Build Command and Output Directory empty.
-4. Deploy. Every `git push` redeploys automatically.
-5. Optional: add a custom domain under Project Settings, Domains.
+```text
+index.html          Main page structure
+css/styles.css      Website styles and themes
+js/content.js       Portfolio profile, skills, projects, and contact content
+js/app.js           Navigation, content rendering, and scroll effects
+js/logos.js         Technology logo data
+js/icons.js         Icons and logo matching
+js/effects.js       Dial and glass highlight effects
+js/scenes.js        Canvas background scenes
+js/explore.js       Optional theme and scene explorer
+js/utils.js         Shared helper functions
+assets/images/      Project images
+assets/             Static assets and resume
+vercel.json         Vercel deployment configuration
+favicon.svg         Website favicon
+```
 
-CLI alternative: `npm i -g vercel`, then run `vercel` in this folder.
+## Deployment
 
-## Notes
+The portfolio is deployed on Vercel:
 
-- Fonts (Cormorant Garamond and Manrope) load from Google Fonts.
-- The look is fixed to Noir with the hero-city-to-projector-beam scene. Open `/#explore` to try other themes, backgrounds and scenes.
-- Animations respect the visitor's "reduce motion" setting.
-- `css/styles.css` still contains some rules left over from design experiments; they are safe to prune later.
+[https://adityakumarrajpoot.vercel.app](https://adityakumarrajpoot.vercel.app)
+
+Push changes to the connected GitHub repository to trigger a Vercel deployment.
+
+## Contact
+
+- Email: [meaditya031@gmail.com](mailto:meaditya031@gmail.com)
+- GitHub: [github.com/Adi031](https://github.com/Adi031)
+- LinkedIn: [linkedin.com/in/aditya-kumar-rajpoot](https://www.linkedin.com/in/aditya-kumar-rajpoot/)
